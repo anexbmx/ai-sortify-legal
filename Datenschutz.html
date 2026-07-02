@@ -123,9 +123,9 @@
       </tr>
       <tr>
         <td>KI-Workflow-Daten</td>
-        <td>Aus Dokumenten extrahierter Text, Dokumentmetadaten, Nutzeranweisungen, Prompt-Kontext fuer Klassifizierung, KI-Ausgabe, Konfidenz-/Pruefstatus, Labels und Ordnerpfade.</td>
+        <td>Ausgewaehlte Dokumente oder Dokumentbilder, aus Dokumenten extrahierter Text, Dateinamen, Dokumentmetadaten, Ordner-/Workspace-Kontext, Assistentennachrichten, optionale Sprachaufnahmen oder Transkripte, Prompt-Kontext fuer Klassifizierung, KI-Ausgabe, Konfidenz-/Pruefstatus, Labels und Ordnerpfade.</td>
         <td>KI-gestuetzte Klassifizierung, Extraktion, Dateibenennung, Routing, Pruefung und Verbesserung der Zuverlaessigkeit des angeforderten Workflows.</td>
-        <td>Dokumente, Nutzeranweisungen, Backend-Verarbeitung, KI-Anbieter.</td>
+        <td>Dokumente, Nutzeranweisungen, AI Sortify Backend-Verarbeitung, Google Vertex AI / Gemini und OpenAI fuer Sprachtranskription oder Sprachassistent-Funktionen.</td>
       </tr>
       <tr>
         <td>Abonnement- und Kaufdaten</td>
@@ -233,11 +233,15 @@
 
   <h2>6. KI- und Dokumentenverarbeitung</h2>
   <p>
-    AI Sortify kann Dokumenttext, Dokumentbilder, Dateinamen, Metadaten und
-    Nutzeranweisungen an gehostete Backend-Dienste und KI-Anbieter senden, um
-    Klassifizierung, Extraktion, Dateibenennung, Ordnerrouting,
-    Pruefungsvorschlaege und verwandte Workflow-Aufgaben auszufuehren. Die
-    KI-Verarbeitung dient der angeforderten Funktion.
+    AI Sortify kann ausgewaehlte Dokumente, Dokumentbilder, extrahierten Text,
+    Dateinamen, Metadaten, Ordner- oder Workspace-Kontext,
+    Assistentennachrichten sowie optionale Sprachaufnahmen oder Transkripte an
+    gehostete Backend-Dienste von AI Sortify senden. Das Backend verarbeitet
+    KI-Dokumentenklassifizierung, Extraktion, Dateibenennung, Ordnerrouting,
+    Pruefungsvorschlaege und Assistentenanfragen mit Google Vertex AI / Gemini.
+    Sprachtranskription und Sprachassistent-Funktionen koennen OpenAI
+    verwenden. Die KI-Verarbeitung dient nur der vom Nutzer angeforderten
+    Funktion.
   </p>
   <p>
     KI-Ausgaben koennen unvollstaendig oder fehlerhaft sein. Nutzer bleiben
@@ -313,9 +317,14 @@
         <td>Konto-IDs, Request-Metadaten, Drive-Verbindungsdaten, Dokumenten-Workflow-Daten.</td>
       </tr>
       <tr>
-        <td>Google Gemini oder andere von AI Sortify genutzte KI-Dienste</td>
-        <td>KI-Klassifizierung, Extraktion, Benennung und Workflow-Unterstuetzung.</td>
-        <td>Dokumenttext/-bilder/-metadaten und Nutzeranweisungen, soweit fuer die angeforderte KI-Aufgabe erforderlich.</td>
+        <td>Google Vertex AI / Gemini</td>
+        <td>KI-Klassifizierung, Extraktion, Benennung, Ordnerrouting, Pruefungsvorschlaege und Assistentenanfragen.</td>
+        <td>Ausgewaehlte Dokumente oder Dokumentbilder, extrahierter Text, Dateinamen, Metadaten, Ordner-/Workspace-Kontext, Assistentennachrichten und Nutzeranweisungen, soweit fuer die angeforderte KI-Aufgabe erforderlich.</td>
+      </tr>
+      <tr>
+        <td>OpenAI</td>
+        <td>Sprachtranskription und Sprachassistent-Unterstuetzung, wenn Sprachfunktionen genutzt werden.</td>
+        <td>Optionale Sprachaufnahmen, Transkripte, Assistentennachrichten und Kontext, soweit fuer die angeforderte Sprachfunktion erforderlich.</td>
       </tr>
       <tr>
         <td>Apple App Store / Apple Sign-In</td>

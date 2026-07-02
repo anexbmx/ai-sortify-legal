@@ -120,9 +120,9 @@
       </tr>
       <tr>
         <td>AI workflow data</td>
-        <td>Text extracted from documents, document metadata, user instructions, prompt context needed for classification, AI output, confidence/review status, generated labels and folder paths.</td>
+        <td>Selected documents or document images, text extracted from documents, filenames, document metadata, folder/workspace context, assistant messages, optional voice recordings or transcripts, prompt context needed for classification, AI output, confidence/review status, generated labels and folder paths.</td>
         <td>AI-assisted classification, extraction, file naming, routing, review, and improving reliability of the requested workflow.</td>
-        <td>Your documents, your instructions, backend processing, AI providers.</td>
+        <td>Your documents, your instructions, AI Sortify backend processing, Google Vertex AI / Gemini, and OpenAI for voice transcription or voice assistant features.</td>
       </tr>
       <tr>
         <td>Subscription and purchase data</td>
@@ -229,11 +229,14 @@
 
   <h2>6. AI and document processing</h2>
   <p>
-    AI Sortify may send document text, document images, filenames, metadata, and
-    user instructions to hosted backend services and AI providers to perform
-    classification, extraction, file naming, folder routing, review suggestions,
-    and related workflow tasks. AI processing is used to provide the feature the
-    user requested.
+    AI Sortify may send selected documents, document images, extracted text,
+    filenames, metadata, folder or workspace context, assistant messages, and
+    optional voice recordings or transcripts to AI Sortify hosted backend
+    services. The backend processes AI document classification, extraction,
+    file naming, folder routing, review suggestions, and assistant requests
+    using Google Vertex AI / Gemini. Voice transcription and voice assistant
+    features may use OpenAI. AI processing is used only to provide the feature
+    the user requested.
   </p>
   <p>
     AI output can be incomplete or inaccurate. Users remain responsible for
@@ -310,9 +313,14 @@
         <td>Account identifiers, request metadata, Drive connection data, document workflow data.</td>
       </tr>
       <tr>
-        <td>Google Gemini or other AI services used by AI Sortify</td>
-        <td>AI-assisted classification, extraction, naming, and workflow support.</td>
-        <td>Document text/images/metadata and user instructions needed for the requested AI task.</td>
+        <td>Google Vertex AI / Gemini</td>
+        <td>AI-assisted document classification, extraction, naming, folder routing, review suggestions, and assistant requests.</td>
+        <td>Selected documents or document images, extracted text, filenames, metadata, folder/workspace context, assistant messages, and user instructions needed for the requested AI task.</td>
+      </tr>
+      <tr>
+        <td>OpenAI</td>
+        <td>Voice transcription and voice assistant support when you use voice features.</td>
+        <td>Optional voice recordings, transcripts, assistant messages, and context needed for the requested voice feature.</td>
       </tr>
       <tr>
         <td>Apple App Store / Apple Sign-In</td>
