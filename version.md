@@ -1,5 +1,5 @@
 # AI Sortify Legal
 
-Last updated: June 17, 2026
+Last updated: July 2, 2026
 
-Pages: Terms, Privacy, Impressum, DPA, Licenses.
+Pages: Terms, Terms-de, Privacy, Datenschutz, Impressum, Imprint, DPA, DPA-de, Licenses, Licenses-de.
